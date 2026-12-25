@@ -2,7 +2,7 @@
 
 Trainer offline untuk `bio4.exe`, dengan UI bergaya Windows 11. **Vibe coded** dengan bantuan Claude (AI).
 
-> Status: belum diuji di game.
+> Status: diuji di game.
 
 ## Fitur (hotkey Numpad 1-7)
 - **Pemain:** HP penuh (Leon, Ashley), anti cengkeraman*, ubah HP maksimum
