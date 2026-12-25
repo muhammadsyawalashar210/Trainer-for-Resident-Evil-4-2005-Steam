@@ -12,6 +12,10 @@ Trainer offline untuk `bio4.exe`, dengan UI bergaya Windows 11. **Vibe coded** d
 
 \* eksperimental
 
+## Quickstart
+1. Download .exe file di Release page Github
+2. Jalankan saat game berjalan
+
 ## Build
 1. Install Python (centang "Add Python to PATH").
 2. Jalankan `build.bat`.
